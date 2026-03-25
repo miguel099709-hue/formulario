@@ -1,0 +1,162 @@
+/* Estilos generales del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- Estructura Principal --- */
+#header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+#main-content {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* --- Contenedor del Formulario --- */
+#form-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+#form-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#form-container p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* --- Formulario y sus elementos --- */
+#contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+}
+
+/* --- Botón de Envío --- */
+#submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#submit-button:hover {
+    background-color: #004494;
+}
+/*
+
+ESTILOS PARA LA PÁGINA DE AGRADECIMIENTO
+
+*/
+
+/* Usamos la clase que acabamos de agregar para que estos estilos
+   solo se apliquen cuando el body tenga la clase .pagina-gracias */
+
+.pagina-gracias {
+    /* Centrado perfecto en cualquier pantalla (vertical y horizontal) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ocupa toda la altura de la pantalla */
+    text-align: center; /* Centra el texto dentro del contenedor */
+    background: #f0f4f8; /* Un fondo suave y moderno */
+}
+
+/* Animación de entrada para el contenedor */
+.pagina-gracias .container {
+    opacity: 0; /* Empieza invisible */
+    transform: translateY(20px); /* Empieza un poco abajo */
+    animation: fadeInSlideUp 0.8s ease-out 0.3s forwards; /* Nombre, duración, curva, retraso, estado final */
+    max-width: 500px; /* Ancho máximo para pantallas grandes */
+    width: 90%;       /* Ocupa el 90% en pantallas pequeñas */
+}
+
+/* Definimos la animación */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos para el título y el párrafo */
+.pagina-gracias h1 {
+    font-size: 2.5rem; /* Tamaño de fuente grande */
+    color: #1e88e5;    /* Un color azul vibrante */
+    margin-bottom: 0.5em;
+}
+
+.pagina-gracias p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 1.5em;
+}
+
+/* Estilos para el botón de "Volver" para que se vea igual que el de "Enviar" */
+.pagina-gracias .btn {
+    display: inline-block; /* Para que se comporte como un bloque pero en línea */
+    padding: 12px 25px;
+    background-color: #1e88e5; /* Mismo azul que el título */
+    color: white;
+    text-decoration: none; /* Quita el subrayado del enlace */
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Transiciones suaves */
+}
+
+.pagina-gracias .btn:hover {
+    background-color: #1565c0; /* Un azul más oscuro al pasar el ratón */
+    transform: scale(1.05); /* Ligeramente más grande al pasar el ratón */
+}

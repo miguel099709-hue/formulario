@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+    <!-- Enlace a la hoja de estilos CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header id="header">
+        <h1>Mi Proyecto con Node.js y XAMPP</h1>
+    </header>
+
+    <main id="main-content">
+        <section id="form-container">
+            <h2>Formulario de Registro</h2>
+            <p>Completa los siguientes campos para registrarte en la base de datos.</p>
+            
+            <!-- 
+                - action="/registrar-usuario": Esta es la ruta en tu servidor Node.js que recibirá los datos.
+                - method="POST": Método HTTP para enviar datos y crear un nuevo recurso.
+            -->
+            <form action="/registrar-usuario" method="POST" id="contact-form">
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre de Usuario:</label>
+                    <!-- El atributo "name" es crucial para que Node.js identifique el dato -->
+                    <input type="text" id="nombre" name="nombreUsuario" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="correoElectronico" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje (Opcional):</label>
+                    <textarea id="mensaje" name="mensajeUsuario" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" id="submit-button">Enviar a Base de Datos</button>
+            
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 - Un proyecto de programador junior</p>
+    </footer>
+
+</body>
+</html>
