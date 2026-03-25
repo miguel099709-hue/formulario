@@ -6,7 +6,7 @@ const db = require('./db');
 
 // 2. INICIALIZAR LA APP Y DEFINIR EL PUERTO
 const app = express();
-const PORT = 5000; // Puedes usar cualquier puerto libre, 3000 es un estándar.
+const PORT = process.env.PORT || 5000; // Puedes usar cualquier puerto libre, 3000 es un estándar.
 
 // 3. CONFIGURAR MIDDLEWARE
 // Middleware para entender los datos de formularios (como el nuestro)
@@ -55,6 +55,6 @@ app.post('/registrar-usuario', async (req, res) => {
 });
 
 // 5. INICIAR EL SERVIDOR
-app.listen(PORT, () => {
-    console.log(`¡Servidor corriendo exitosamente en http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Servidor corriendo en el puerto ${PORT}`);
 });
